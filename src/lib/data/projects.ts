@@ -2,117 +2,158 @@ import type { ProjectItem } from '#lib/types/portfolio.ts';
 
 export const PROJECTS: ProjectItem[] = [
 	{
-		id: 'khmer-living-archive',
-		category: 'security',
-		year: '2026',
-		accent: '#D97706',
-		title: {
-			ja: 'クメール農具デジタルアーカイブ',
-			km: 'បណ្ណសាររស់នៃឧបករណ៍កសិកម្មខ្មែរ',
-			en: 'The Khmer Living Archive'
-		},
-		subtitle: {
-			ja: 'Next.js・PostgreSQL RLS・二言語対応文化アーカイブ',
-			km: 'Next.js • PostgreSQL RLS • បណ្ណសារពីរភាសា',
-			en: 'Next.js • PostgreSQL RLS • Bilingual Heritage Platform'
-		},
-		summary: {
-			ja: 'カンボジア・コンポンチャム州の伝統的な農具と口承記録を保存する二言語（クメール語・英語）アーカイブです。投稿から審査、公開までを一貫して管理できます。',
-			km: 'បណ្ណសារឌីជីថលពីរភាសា (ខ្មែរ/អង់គ្លេស) សម្រាប់អភិរក្សឧបករណ៍កសិកម្មបុរាណ និងការចងចាំពីខេត្តកំពង់ចាម។',
-			en: 'A bilingual Khmer/English cultural archive preserving traditional Cambodian farming implements and oral histories from Kampong Cham Province.'
-		},
-		impact: {
-			ja: 'Supabase PostgreSQL の行レベルセキュリティ（RLS）と SECURITY DEFINER 関数により、ブラウザからの不正公開をデータベース層で完全に遮断しました。',
-			km: 'ការពារសុវត្ថិភាពដោយ PostgreSQL RLS និងមុខងារ SECURITY DEFINER ដើម្បីទប់ស្កាត់ការក្លែងបន្លំពី Browser Console។',
-			en: 'Enforced database-level moderation with PostgreSQL RLS policies and SECURITY DEFINER RPCs, blocking all client-side publish bypasses.'
-		},
-		tech: ['Next.js', 'React', 'Supabase', 'PostgreSQL RLS', 'Vercel'],
-		repoUrl: 'https://github.com/NeptrQ/Traditional-Farming-Tools',
-		liveUrl: 'https://traditional-farming-tools.vercel.app/'
-	},
-	{
 		id: 'tradevault',
 		category: 'fullstack',
+		image: '/images/projects/tradevault.png',
 		year: '2026',
-		accent: '#0EA5E9',
+		accent: '#2563EB',
 		title: {
-			ja: 'TradeVault 取引分析プラットフォーム',
-			km: 'TradeVault ប្រព័ន្ធវិភាគ និងកំណត់ត្រាជួញដូរ',
-			en: 'TradeVault Analytics Platform'
+			en: 'TradeVault — Personal Trading Operating System',
+			ja: 'TradeVault — トレード記録・分析プラットフォーム',
+			km: 'TradeVault — ប្រព័ន្ធកំណត់ត្រា និងវិភាគការជួញដូរ'
 		},
 		subtitle: {
-			ja: 'TypeScript・フルスタック資産・損益トラッキング',
-			km: 'TypeScript • ផ្ទាំងគ្រប់គ្រងប្រតិបត្តិការ • Supabase',
-			en: 'TypeScript • Full-Stack Trading Journal • Vercel'
+			en: 'Next.js • React • Supabase • Recharts',
+			ja: 'Next.js・React・Supabase・Recharts',
+			km: 'Next.js • React • Supabase • Recharts'
+		},
+		role: {
+			en: 'Full-Stack Developer',
+			ja: '設計・フルスタック開発（個人制作）',
+			km: 'អ្នករចនា និងអភិវឌ្ឍ Full-Stack'
 		},
 		summary: {
-			ja: '損益（P&L）ダッシュボード、資産曲線、日別カレンダー、複数口座管理を備えた TypeScript 製のフルスタック取引記録・分析プラットフォームです。',
-			km: 'វេទិកា TypeScript ពេញលេញសម្រាប់តាមដានប្រតិបត្តិការជួញដូរ តារាងប្រាក់ចំណេញ/ខាត ប្រតិទិនប្រចាំថ្ងៃ និងគណនីច្រើន។',
-			en: 'A full-stack TypeScript trading journal featuring P&L analytics, equity curves, a daily trading calendar, and multi-account tracking.'
+			en: 'A full-stack trading journal and performance analytics web app featuring P&L dashboards, equity curves, a daily calendar, multi-account tracking, and a real-time risk position calculator.',
+			ja: '損益（P&L）ダッシュボード、資産曲線、日別カレンダー、複数口座管理、リスク計算機能を備えたフルスタックのトレード分析 Web アプリです。',
+			km: 'កម្មវិធី Web Full-Stack សម្រាប់តាមដានប្រាក់ចំណេញ/ខាត ខ្សែកោងដើមទុន ប្រតិទិនប្រចាំថ្ងៃ ការគ្រប់គ្រងគណនីច្រើន និងឧបករណ៍គណនាហានិភ័យ។'
 		},
 		impact: {
-			ja: '厳格な TypeScript 型定義とレスポンシブな分析 UI を組み合わせ、複雑な時系列トレードデータを直感的に可視化しました。',
-			km: 'បង្កើតឡើងដោយប្រើ TypeScript តឹងរ៉ឹង និង UI វិភាគទិន្នន័យដែលងាយស្រួលមើលទាំងលើទូរស័ព្ទ និងកុំព្យូទ័រ។',
-			en: 'Built with strict TypeScript, reusable component architecture, and responsive data visualization deployed to Vercel.'
+			en: 'Built interactive Recharts analytics, Supabase authentication & database persistence, and a rule-based Smart Review panel deployed live on Vercel.',
+			ja: 'Recharts による可視化、Supabase の認証・データ永続化、ルールベースの振り返り機能を実装し、Vercel 上に公開しました。',
+			km: 'បង្កើតតារាងវិភាគដោយ Recharts, ការរក្សាទុកទិន្នន័យលើ Supabase និងដាក់ដំណើរការផ្ទាល់លើ Vercel។'
 		},
-		tech: ['TypeScript', 'Next.js', 'Tailwind CSS', 'Supabase', 'Vercel'],
+		highlights: {
+			en: [
+				'Dashboard tracking Net P&L, Win Rate, Profit Factor, and Average R-multiple',
+				'Real-time risk-management calculator for position sizing before entering trades',
+				'Visual daily P&L calendar, goal progress bars, and qualitative journal notes'
+			],
+			ja: [
+				'勝率・プロフィットファクター・平均 R 倍率を可視化するダッシュボード',
+				'口座残高と許容リスク率から適正サイズを即座に計算するリスク計算機',
+				'日別トレードカレンダー、目標進捗バー、定性ジャーナル記録機能'
+			],
+			km: [
+				'ផ្ទាំង Dashboard បង្ហាញ Win Rate, Profit Factor និង Avg R',
+				'គណនាទំហំ Position និងហានិភ័យភ្លាមៗមុនពេលជួញដូរ',
+				'តារាងប្រតិទិនប្រចាំថ្ងៃ និងកំណត់ហេតុតាមដានគោលដៅ'
+			]
+		},
+		tech: ['React', 'Next.js', 'TypeScript', 'Supabase', 'Recharts', 'Tailwind CSS'],
 		repoUrl: 'https://github.com/NeptrQ/tradevault',
 		liveUrl: 'https://tradevault-15if-chi.vercel.app/'
 	},
 	{
-		id: 'ecommerce-microservices',
-		category: 'cloud',
+		id: 'khmer-living-archive',
+		category: 'fullstack',
+		image: '/images/projects/farming-tools.png',
 		year: '2026',
-		accent: '#10B981',
+		accent: '#D97706',
 		title: {
-			ja: 'Eコマース・マイクロサービス基盤',
-			km: 'ប្រព័ន្ធ E-Commerce Microservices លើ Kubernetes',
-			en: 'E-Commerce Microservices Platform'
+			en: 'Traditional Farming Tools — Khmer Living Archive',
+			ja: 'クメール伝統農具デジタルアーカイブ',
+			km: 'បណ្ណសាររស់នៃឧបករណ៍កសិកម្មខ្មែរ'
 		},
 		subtitle: {
-			ja: 'Kubernetes・NGINX Ingress・API Gateway・分散ログ',
-			km: 'Kubernetes • NGINX Ingress • Docker Compose • MongoDB',
-			en: 'Kubernetes • NGINX Ingress • Docker • MongoDB'
+			en: 'Next.js • React • PostgreSQL RLS • Bilingual (KH/EN)',
+			ja: 'Next.js・React・PostgreSQL RLS・二言語対応',
+			km: 'Next.js • React • PostgreSQL RLS • ពីរភាសា'
+		},
+		role: {
+			en: 'Full-Stack Developer & Database Designer',
+			ja: 'データベース設計・フルスタック実装',
+			km: 'អ្នករចនា Database និងអភិវឌ្ឍ Web'
 		},
 		summary: {
-			ja: 'API Gateway、認証、商品、注文、登録の各サービスを分離し、Docker Compose および Kubernetes（Minikube）上で動作するクラウドネイティブ基盤です。',
-			km: 'ស្ថាបត្យកម្ម Microservices ដែលបំបែកសេវាកម្ម API Gateway, Auth, Product, Order និង Register ដំណើរការលើ Docker និង Kubernetes។',
-			en: 'A cloud-native Node.js microservices architecture with an API Gateway, Auth/Product/Order services, NGINX Ingress, and MongoDB.'
+			en: 'A bilingual Khmer/English digital museum preserving traditional Cambodian farming implements and elder oral histories from Kampong Cham Province, with community submissions and a moderation queue.',
+			ja: 'カンボジア・コンポンチャム州の伝統農具と口承記録を保存する二言語（クメール語・英語）デジタルアーカイブです。一般公開カタログに加え、投稿と審査・公開フローを備えています。',
+			km: 'សារមន្ទីរឌីជីថលពីរភាសា (ខ្មែរ/អង់គ្លេស) សម្រាប់អភិរក្សឧបករណ៍កសិកម្មបុរាណពីខេត្តកំពង់ចាម មានទាំងការបញ្ចូលទិន្នន័យពីសហគមន៍ និងការត្រួតពិនិត្យមុនផ្សព្វផ្សាយ។'
 		},
 		impact: {
-			ja: 'BusyBox サイドカーによるログ収集と NGINX Ingress ルーティングを実装し、コンテナ単位のスケーラビリティと障害分離を実現しました。',
-			km: 'រៀបចំ BusyBox sidecar logging និង NGINX Ingress ដើម្បីគ្រប់គ្រងចរាចរណ៍ទិន្នន័យ និងតាមដាន Log តាម Container នីមួយៗ។',
-			en: 'Implemented NGINX Ingress routing and BusyBox sidecar logging across Kubernetes pods for clean service isolation.'
+			en: 'Protected contributor submissions and reviewer publishing at the PostgreSQL layer with Row-Level Security (RLS) and SECURITY DEFINER functions.',
+			ja: 'Supabase PostgreSQL の行レベルセキュリティ（RLS）とサーバー関数により、不正な公開操作をデータベース層で防止しました。',
+			km: 'ការពារសិទ្ធិបញ្ចូល និងការផ្សព្វផ្សាយនៅកម្រិត PostgreSQL ដោយប្រើ RLS និង SECURITY DEFINER។'
 		},
-		tech: ['Node.js', 'Kubernetes', 'Docker', 'NGINX Ingress', 'MongoDB'],
-		repoUrl: 'https://github.com/NeptrQ/ecommerce-microservices'
+		highlights: {
+			en: [
+				'Khmer-first bilingual UI with interactive specimen hotspots and detail modals',
+				'Database-enforced submission workflow (pending → published / returned)',
+				'Validated photo uploads (5 MB / MIME checks) stored in Supabase Storage'
+			],
+			ja: [
+				'クメール語表示を優先した二言語 UI とインタラクティブな農具解説ビュー',
+				'SQL 層で保護された投稿・差し戻し・公開ワークフロー',
+				'ファイルサイズ・形式検証付きの安全な写真アップロード機能'
+			],
+			km: [
+				'ចំណុចប្រទាក់អក្សរខ្មែរ និងអង់គ្លេស រួមជាមួយរូបភាពបង្ហាញចំណុចលម្អិត',
+				'ប្រព័ន្ធពិនិត្យស្នើសុំ (pending → published / returned) ការពារដោយ RLS',
+				'ពិនិត្យទំហំ និងប្រភេទរូបភាពមុនពេល Upload ទៅ Supabase Storage'
+			]
+		},
+		tech: ['React', 'Next.js', 'JavaScript', 'Supabase', 'PostgreSQL RLS', 'Vercel'],
+		repoUrl: 'https://github.com/NeptrQ/Traditional-Farming-Tools',
+		liveUrl: 'https://traditional-farming-tools.vercel.app/'
 	},
 	{
-		id: 'student-management-k8s',
-		category: 'cloud',
-		year: '2026',
-		accent: '#8B5CF6',
+		id: 'spiderweb',
+		category: 'frontend',
+		image: '/images/projects/spiderweb.png',
+		year: '2025',
+		accent: '#7C3AED',
 		title: {
-			ja: '学生管理マイクロサービス（K8s）',
-			km: 'ប្រព័ន្ធគ្រប់គ្រងនិស្សិត Microservices លើ K8s',
-			en: 'Student Management on Kubernetes'
+			en: 'SpiderWeb — Regional Spider Species Encyclopedia',
+			ja: 'SpiderWeb — 地域別クモ図鑑 Web サイト',
+			km: 'SpiderWeb — គេហទំព័រស្វែងយល់អំពីប្រភេទពីងពាង'
 		},
 		subtitle: {
-			ja: 'マルチポッド構成・API Gateway・MongoDB Atlas',
-			km: 'Multi-Pod Kubernetes • API Gateway • MongoDB Atlas',
-			en: 'Multi-Pod Kubernetes • API Gateway • MongoDB Atlas'
+			en: 'HTML5 • CSS3 • JavaScript • Interactive Filtering',
+			ja: 'HTML5・CSS3・JavaScript・インタラクティブ図鑑',
+			km: 'HTML5 • CSS3 • JavaScript • Interactive UI'
+		},
+		role: {
+			en: 'Team Frontend Developer',
+			ja: 'フロントエンド開発（チーム制作）',
+			km: 'អ្នកអភិវឌ្ឍ Frontend (ការងារក្រុម)'
 		},
 		summary: {
-			ja: 'API Gateway（Port 5000）、登録サービス（5001）、削除サービス（5002）を独立した Kubernetes Pod としてデプロイし、MongoDB Atlas と連携したシステムです。',
-			km: 'ប្រព័ន្ធចុះឈ្មោះ និងគ្រប់គ្រងនិស្សិតដែលចែកចេញជា API Gateway និង Microservices ដាច់ដោយឡែកលើ Kubernetes Pods ជាមួយ MongoDB Atlas។',
-			en: 'A distributed student registration and management API deployed across multi-pod Kubernetes services backed by MongoDB Atlas.'
+			en: 'An interactive multi-page educational website introducing spider species across world regions (Asia, Europe, America, Africa, Australia) with dynamic region/danger-level filtering and visual cards.',
+			ja: 'アジア・ヨーロッパ・アメリカ・アフリカ・オセアニアなど地域別のクモを学べる複数ページのインタラクティブ図鑑サイトです。地域や危険度による絞り込み検索を実装しました。',
+			km: 'គេហទំព័រអប់រំដែលបង្ហាញអំពីប្រភេទពីងពាងតាមតំបន់នានាជុំវិញពិភពលោក មានមុខងារចម្រោះតាមតំបន់ និងកម្រិតគ្រោះថ្នាក់។'
 		},
 		impact: {
-			ja: 'Pod 間のサービスディスカバリと YAML マニフェスト設計により、単一障害点を減らした安定した API 連携を構築しました。',
-			km: 'រៀបចំ Kubernetes Pod និង Service YAML ដើម្បីឱ្យសេវាកម្មនីមួយៗទំនាក់ទំនងគ្នាបានរលូន និងមានស្ថិរភាព។',
-			en: 'Configured Kubernetes Pod/Service YAML manifests for clean inter-service routing and cloud database persistence.'
+			en: 'Collaborated in a 4-page Git branch workflow (Home, Spider Database, Region, Contact) using vanilla JavaScript DOM filtering and responsive CSS styling.',
+			ja: 'Git のブランチ運用を用いた 4 ページ構成のチーム開発を行い、JavaScript によるリアルタイムフィルタリングとレスポンシブデザインを構築しました。',
+			km: 'សហការជាក្រុមតាម Git Branching Workflow (Home, Spider, Region, Contact) ដោយប្រើ JavaScript DOM Filtering និង CSS Responsive។'
 		},
-		tech: ['Node.js', 'Kubernetes', 'MongoDB Atlas', 'REST API', 'Docker'],
-		repoUrl: 'https://github.com/NeptrQ/student-management-microservices'
+		highlights: {
+			en: [
+				'Dynamic JavaScript filtering by world region and danger level across 18+ species',
+				'Multi-page architecture (`index.html`, `spider.html`, `region.html`, `contact.html`)',
+				'Custom dark-theme visual layout with animated hero media and responsive cards'
+			],
+			ja: [
+				'18 種以上のデータを地域・危険度別に即時絞り込みできる JavaScript フィルター',
+				'役割分担された 4 ページ構成と統一されたダークテーマデザイン',
+				'アニメーション付きヒーロー演出と視認性の高い図鑑カードレイアウト'
+			],
+			km: [
+				'ចម្រោះទិន្នន័យជាង ១៨ ប្រភេទតាមតំបន់ និងកម្រិតគ្រោះថ្នាក់ដោយ JavaScript',
+				'រចនាសម្ព័ន្ធ ៤ ទំព័រច្បាស់លាស់ និងរូបរាង Dark Theme ទាក់ទាញ',
+				'សហការសរសេរកូដតាម GitHub Branch & Merge'
+			]
+		},
+		tech: ['HTML5', 'CSS3', 'JavaScript', 'Git & GitHub'],
+		repoUrl: 'https://github.com/Naraksa/spider-web-final-project'
 	}
 ];
