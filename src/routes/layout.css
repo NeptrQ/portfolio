@@ -4,30 +4,77 @@
 @layer base {
 	html {
 		scroll-behavior: smooth;
-		font-family: 'Inter', 'Noto Sans JP', 'Kantumruy Pro', system-ui, sans-serif;
+		font-family: 'Plus Jakarta Sans', 'Noto Sans JP', 'Kantumruy Pro', system-ui, sans-serif;
 	}
 
 	body {
 		overflow-x: hidden;
-		background-color: #f8f6f1;
-		color: #171614;
+		background-color: #f6f3ec;
+		color: #151412;
 	}
 }
 
-.font-display {
+.font-serif-editorial {
 	font-family: 'Instrument Serif', 'Noto Sans JP', 'Kantumruy Pro', serif;
 }
 
-@keyframes floatSlow {
+.bg-editorial-grid {
+	background-image:
+		linear-gradient(to right, rgba(21, 20, 18, 0.035) 1px, transparent 1px),
+		linear-gradient(to bottom, rgba(21, 20, 18, 0.035) 1px, transparent 1px);
+	background-size: 48px 48px;
+}
+
+@keyframes floatGentle {
 	0%,
 	100% {
-		transform: translateY(0px);
+		transform: translateY(0px) rotate(-1.5deg);
 	}
 	50% {
-		transform: translateY(-6px);
+		transform: translateY(-9px) rotate(1.5deg);
 	}
 }
 
-.animate-float-slow {
-	animation: floatSlow 5.5s ease-in-out infinite;
+@keyframes floatReverse {
+	0%,
+	100% {
+		transform: translateY(0px) rotate(2deg);
+	}
+	50% {
+		transform: translateY(8px) rotate(-2deg);
+	}
+}
+
+@keyframes marqueeLoop {
+	0% {
+		transform: translateX(0%);
+	}
+	100% {
+		transform: translateX(-50%);
+	}
+}
+
+.animate-float-gentle {
+	animation: floatGentle 5.2s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+	animation: floatReverse 6s ease-in-out infinite;
+}
+
+.animate-marquee-track {
+	display: flex;
+	width: max-content;
+	animation: marqueeLoop 34s linear infinite;
+}
+
+.animate-marquee-track:hover {
+	animation-play-state: paused;
+}
+
+.text-extrude-display {
+	text-shadow:
+		0 2px 0 #ddd7cb,
+		0 4px 0 #cbc4b6,
+		0 10px 24px rgba(21, 20, 18, 0.14);
 }

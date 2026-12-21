@@ -1,254 +1,352 @@
-import type { Language, ProjectCategory } from '#lib/types/portfolio.ts';
-
-export interface CopyBundle {
-	nav: {
-		about: string;
-		works: string;
-		skills: string;
-		contact: string;
-	};
-	hero: {
-		badge: string;
-		greeting: string;
-		name: string;
-		role: string;
-		bio: string;
-		ctaProjects: string;
-		ctaGithub: string;
-		photoHint: string;
-		university: string;
-	};
-	archive: {
-		watermark: string;
-		eyebrow: string;
-		heading: string;
-		viewRepo: string;
-		viewLive: string;
-	};
-	toolkit: {
-		eyebrow: string;
-		heading: string;
-		subheading: string;
-	};
-	showcase: {
-		eyebrow: string;
-		heading: string;
-		filters: Record<ProjectCategory, string>;
-		impactLabel: string;
-		codeBtn: string;
-		liveBtn: string;
-	};
-	promise: {
-		eyebrow: string;
-		heading: string;
-		lead: string;
-		pillars: { title: string; body: string }[];
-		contactTitle: string;
-		contactNote: string;
-	};
-	footer: string;
-}
+import type { CopyBundle, Language } from '#lib/types/portfolio.ts';
 
 export const COPY: Record<Language, CopyBundle> = {
-	ja: {
-		nav: {
-			about: '自己紹介',
-			works: '制作実績',
-			skills: '技術スタック',
-			contact: '連絡先'
-		},
-		hero: {
-			badge: '日本の企業向けポートフォリオ・2026年冬',
-			greeting: 'はじめまして、スローン・ヴァヌットと申します。',
-			name: 'SRORN VANUTH',
-			role: 'フルスタック ＆ クラウドエンジニア志望（AUPP ICT専攻）',
-			bio: '安全性を重視したデータベース設計（PostgreSQL RLS）から、TypeScript・SvelteKit を用いた高速な UI 開発、Docker・Kubernetes によるマイクロサービス構築まで一貫して手がけています。',
-			ctaProjects: 'プロジェクトを見る',
-			ctaGithub: 'GitHubを見る',
-			photoHint: 'プロフィール写真準備中（static/portrait.jpg）',
-			university: 'American University of Phnom Penh (AUPP)'
-		},
-		archive: {
-			watermark: 'Selected Works',
-			eyebrow: '厳選プロジェクト',
-			heading: '設計から公開までやり切った、実務志向の4作品',
-			viewRepo: 'GitHub',
-			viewLive: '公開サイト'
-		},
-		toolkit: {
-			eyebrow: '技術スタック',
-			heading: 'My Technical Toolkit',
-			subheading:
-				'型安全なフロントエンド、堅牢なデータベース権限設計、クラウド基盤まで幅広く対応します。'
-		},
-		showcase: {
-			eyebrow: '詳細プロジェクト一覧',
-			heading: 'Beyond the Code',
-			filters: {
-				all: 'すべて',
-				fullstack: 'フルスタック・TS',
-				cloud: 'クラウド・K8s',
-				security: 'DBセキュリティ・文化'
-			},
-			impactLabel: '工夫・成果',
-			codeBtn: 'ソースコード',
-			liveBtn: 'ライブデモ'
-		},
-		promise: {
-			eyebrow: '日本の企業様へ',
-			heading: '安心して任せられるエンジニアを目指して',
-			lead: '見た目だけでなく、「なぜ安全なのか」「どう保守しやすいか」を自分の言葉で説明できる開発を心がけています。',
-			pillars: [
-				{
-					title: '1. データベース起点のセキュリティ',
-					body: 'フロントエンドの制御だけに頼らず、PostgreSQL の RLS やサーバー側関数で不正アクセスを防ぎます。'
-				},
-				{
-					title: '2. 丁寧な品質管理とチーム開発',
-					body: 'TypeScript の型検査、ESLint・Prettier、GitHub Issue / PR による小さな単位での開発を徹底しています。'
-				},
-				{
-					title: '3. 多言語・異文化への適応力',
-					body: 'クメール語・英語に加え、日本語（JLPT）の習得にも力を入れており、日本のチームと円滑に協働する意欲があります。'
-				}
-			],
-			contactTitle: 'お問い合わせ・リンク',
-			contactNote: '採用・インターンシップ・面談のご連絡をお待ちしております。'
-		},
-		footer: '© 2026 Srorn Vanuth — SvelteKit・TypeScript・Cloudflare Workers で構築'
-	},
-	km: {
-		nav: {
-			about: 'អំពីខ្ញុំ',
-			works: 'ស្នាដៃ',
-			skills: 'ជំនាញ',
-			contact: 'ទំនាក់ទំនង'
-		},
-		hero: {
-			badge: 'ផតហ្វូលីយ៉ូសម្រាប់ក្រុមហ៊ុនជប៉ុន • ២០២៦',
-			greeting: 'សួស្តី ខ្ញុំបាទឈ្មោះ ស្រន វ៉ាន់នុត។',
-			name: 'SRORN VANUTH',
-			role: 'វិស្វករ Full-Stack និង Cloud (និស្សិត ICT នៅ AUPP)',
-			bio: 'ខ្ញុំបង្កើតកម្មវិធី Web ដែលមានសុវត្ថិភាពខ្ពស់ជាមួយ TypeScript, SvelteKit, Next.js, PostgreSQL (RLS) និងប្រព័ន្ធ Microservices លើ Docker និង Kubernetes។',
-			ctaProjects: 'មើលគម្រោង',
-			ctaGithub: 'បើក GitHub',
-			photoHint: 'រូបភាពផ្ទាល់ខ្លួននឹងដាក់បន្ថែមពេលក្រោយ',
-			university: 'សាកលវិទ្យាល័យអាមេរិកាំងភ្នំពេញ (AUPP)'
-		},
-		archive: {
-			watermark: 'Selected Works',
-			eyebrow: 'ស្នាដៃសំខាន់ៗ',
-			heading: 'គម្រោងពិតចំនួន ៤ ដែលបង្ហាញពីសមត្ថភាពជាក់ស្តែង',
-			viewRepo: 'GitHub',
-			viewLive: 'គេហទំព័រពិត'
-		},
-		toolkit: {
-			eyebrow: 'ឧបករណ៍បច្ចេកវិទ្យា',
-			heading: 'My Technical Toolkit',
-			subheading: 'បទពិសោធន៍ពី Frontend ទំនើប សុវត្ថិភាព Database រហូតដល់ការដាក់ដំណើរការលើ Cloud។'
-		},
-		showcase: {
-			eyebrow: 'ព័ត៌មានលម្អិតនៃគម្រោង',
-			heading: 'Beyond the Code',
-			filters: {
-				all: 'ទាំងអស់',
-				fullstack: 'Full-Stack & TS',
-				cloud: 'Cloud & K8s',
-				security: 'សុវត្ថិភាព DB'
-			},
-			impactLabel: 'ចំណុចពិសេស',
-			codeBtn: 'មើលកូដ',
-			liveBtn: 'សាកល្បងប្រើ'
-		},
-		promise: {
-			eyebrow: 'សម្រាប់ក្រុមហ៊ុនជប៉ុន',
-			heading: 'ការអភិវឌ្ឍប្រកបដោយទំនុកចិត្ត និងការទទួលខុសត្រូវ',
-			lead: 'ខ្ញុំផ្តោតលើកូដស្អាត សុវត្ថិភាពទិន្នន័យ និងការពន្យល់ច្បាស់លាស់រាល់បច្ចេកទេសដែលខ្ញុំសរសេរ។',
-			pillars: [
-				{
-					title: '១. សុវត្ថិភាពកម្រិត Database',
-					body: 'មិនពឹងផ្អែកតែលើ UI ឡើយ—ប្រើ PostgreSQL RLS និងមុខងារ Server-side ដើម្បីការពារទិន្នន័យ។'
-				},
-				{
-					title: '២. គុណភាពកូដ និង Git Workflow',
-					body: 'ប្រើ TypeScript តឹងរ៉ឹង ESLint, Prettier និង GitHub Issue / PR ដើម្បីងាយស្រួលធ្វើការជាក្រុម។'
-				},
-				{
-					title: '៣. ទំនាក់ទំនង ៣ ភាសា',
-					body: 'ប្រើប្រាស់ភាសាខ្មែរ អង់គ្លេស និងកំពុងសិក្សាភាសាជប៉ុន (JLPT) ដើម្បីសហការជាមួយក្រុមការងារជប៉ុន។'
-				}
-			],
-			contactTitle: 'ទំនាក់ទំនង',
-			contactNote: 'រីករាយក្នុងការទទួលឱកាសហាត់ការ និងការងារជាមួយក្រុមហ៊ុនជប៉ុន។'
-		},
-		footer: '© 2026 Srorn Vanuth — បង្កើតដោយ SvelteKit • TypeScript • Cloudflare Workers'
-	},
 	en: {
 		nav: {
-			about: 'About',
-			works: 'Projects',
+			home: 'Home',
+			about: 'About Me',
+			projects: 'Projects',
 			skills: 'Skills',
-			contact: 'Contact'
+			connect: "Let's Connect"
 		},
 		hero: {
-			badge: 'Portfolio for Japanese Tech Companies • 2026',
-			greeting: 'Hello, I am Srorn Vanuth.',
-			name: 'SRORN VANUTH',
-			role: 'Full-Stack & Cloud Engineer (ICT Student at AUPP)',
-			bio: 'I build secure, responsive web applications and distributed backends—combining TypeScript, SvelteKit, Next.js, PostgreSQL Row-Level Security, and Kubernetes microservices.',
-			ctaProjects: 'Explore Projects',
-			ctaGithub: 'View GitHub',
-			photoHint: 'Portrait photo coming soon (static/portrait.jpg)',
-			university: 'American University of Phnom Penh (AUPP)'
+			eyebrow: 'Software Development Student · AUPP',
+			nameWatermark: 'VANUTH',
+			displayName: 'Srorn Vanuth',
+			japaneseName: 'スロン・ヴァヌット',
+			role: 'Full-Stack Web Developer',
+			statement:
+				'I build responsive web applications using React, Next.js, JavaScript, and PostgreSQL (Supabase)—focusing on clean user interfaces, database-layer security, and practical software that solves real problems.',
+			moreAboutBtn: 'About Me',
+			projectsBtn: 'View Projects',
+			photoPendingLabel: 'Portrait Photo',
+			photoPendingHint: 'Photo coming soon',
+			floatLeft: 'React & Next.js',
+			floatRight: 'AUPP · GPA 3.68',
+			floatBottom: 'JavaScript & Python'
+		},
+		capabilities: {
+			heading: 'What I Can Help You With',
+			subheading: 'Practical areas backed by my real university and personal web projects'
 		},
 		archive: {
-			watermark: 'Selected Works',
-			eyebrow: 'Selected Works',
-			heading: 'Four Real-World Systems Built From Idea to Deployment',
-			viewRepo: 'GitHub',
-			viewLive: 'Live Site'
+			watermarkTop: 'Visual',
+			watermarkBottom: 'Archive',
+			eyebrow: 'Live Project Screenshots',
+			heading: 'A Quick Look at My Websites',
+			inspectHint: 'Click any screenshot card to view project details and links'
 		},
 		toolkit: {
-			eyebrow: 'Technical Stack',
-			heading: 'My Technical Toolkit',
-			subheading:
-				'From strict TypeScript interfaces and database security policies to containerized cloud deployments.'
+			eyebrow: 'What I Have Learned & Used',
+			headingTop: 'My Technical',
+			headingBottom: 'Toolkit',
+			subheading: 'Select any tile to see where I learned and applied it in my projects.',
+			usedInLabel: 'Applied in:'
 		},
 		showcase: {
-			eyebrow: 'Project Deep Dive',
+			eyebrow: 'Featured Work',
 			heading: 'Beyond the Code',
 			filters: {
-				all: 'All',
-				fullstack: 'Full-Stack & TS',
-				cloud: 'Cloud & K8s',
-				security: 'Database Security'
+				all: 'All Projects (3)',
+				fullstack: 'Full-Stack & Database',
+				frontend: 'Frontend & UI'
 			},
-			impactLabel: 'Key Engineering Outcome',
-			codeBtn: 'Source Code',
-			liveBtn: 'Live Demo'
+			roleLabel: 'Role',
+			impactLabel: 'Engineering Highlight',
+			caseStudyBtn: 'Case Study',
+			codeBtn: 'GitHub',
+			liveBtn: 'Live Site',
+			modalClose: 'Close',
+			highlightsTitle: 'Key Implementation Highlights'
 		},
-		promise: {
-			eyebrow: 'Why Work With Me',
-			heading: 'Built for Reliability, Security, and Clear Communication',
-			lead: 'I focus on writing clean code that I can explain line by line—protecting data at the database layer and keeping interfaces fast on any device.',
-			pillars: [
+		about: {
+			eyebrow: 'Background',
+			heading: 'About Me & How I Work',
+			lead: 'A Year 3 Software Development student at AUPP focused on building clean, useful web applications and continuously improving every day.',
+			cards: [
 				{
-					title: '1. Database-First Security',
-					body: 'I never trust browser-only checks. I enforce permissions inside PostgreSQL using RLS policies and SECURITY DEFINER functions.'
+					tag: 'Education • AUPP',
+					title: 'American University of Phnom Penh',
+					meta: 'B.S. in Software Development • Year 3 • GPA 3.68 (Class of 2028)',
+					body: 'Studying software engineering, data structures (Java), web development (React/Next.js/JS), databases (PostgreSQL/Supabase), and Japanese language.'
 				},
 				{
-					title: '2. Clean Tooling & Workflow',
-					body: 'I work with strict TypeScript, ESLint, Prettier, and GitHub Issue / PR workflows so teammates can review every change cleanly.'
+					tag: 'How I Build',
+					title: 'Clean UI & Database Security',
+					meta: 'React • Next.js • Supabase RLS • Git & GitHub',
+					body: 'I focus on making websites mobile-friendly and easy to use while protecting user data at the database level with Row-Level Security.'
 				},
 				{
-					title: '3. Trilingual Collaboration',
-					body: 'Native Khmer, fluent English, and actively studying Japanese (JLPT track) to collaborate effectively with Japanese teams.'
+					tag: 'Languages',
+					title: 'Trilingual Communication',
+					meta: 'Khmer (Native) • English (Fluent) • Japanese (Studying)',
+					body: 'Comfortable collaborating in English and Khmer, and actively studying Japanese to work effectively with Japanese engineering teams.'
 				}
-			],
-			contactTitle: 'Get in Touch',
-			contactNote:
-				'Open to internships and junior software engineering roles in Japan or with Japanese teams.'
+			]
 		},
-		footer: '© 2026 Srorn Vanuth — Built with SvelteKit, TypeScript & Cloudflare Workers'
+		cta: {
+			heading: 'Great Things Begin Together.',
+			subtitle:
+				'Open to software engineering internships, collaborative projects, and junior developer roles. Feel free to reach out anytime.',
+			emailLabel: 'Email',
+			telegramLabel: 'Telegram',
+			phoneLabel: 'Phone'
+		},
+		contactModal: {
+			title: 'Contact Srorn Vanuth',
+			subtitle:
+				'Send an email directly via Gmail or your mail app, or reach me on Telegram & Phone.',
+			subjectLabel: 'Subject',
+			subjectPlaceholder: 'Internship / Project Inquiry',
+			messageLabel: 'Message',
+			messagePlaceholder: 'Hello Vanuth, I would like to connect regarding...',
+			sendGmailBtn: 'Send via Gmail',
+			openMailAppBtn: 'Open Mail App',
+			copyEmailBtn: 'Copy Email',
+			copyPhoneBtn: 'Copy Phone',
+			copiedLabel: 'Copied!',
+			openTelegramBtn: 'Chat on Telegram',
+			callNowBtn: 'Call Now',
+			directInfoTitle: 'Direct Contact Details',
+			closeBtn: 'Close'
+		},
+		footer: {
+			tagline: 'Web applications built with React, Next.js, JavaScript, Python & Supabase.',
+			quickLinksTitle: 'Quick Links',
+			connectTitle: 'Connect With Me',
+			copyright: '© 2026 Srorn Vanuth — Portfolio built with SvelteKit & Cloudflare Workers'
+		}
+	},
+
+	ja: {
+		nav: {
+			home: 'ホーム',
+			about: '自己紹介',
+			projects: '制作実績',
+			skills: 'スキル',
+			connect: 'お問い合わせ'
+		},
+		hero: {
+			eyebrow: 'ソフトウェア開発専攻 • AUPP 3年生',
+			nameWatermark: 'VANUTH',
+			displayName: 'スロン・ヴァヌット（Srorn Vanuth）',
+			japaneseName: 'SRORN VANUTH',
+			role: 'フルスタック Web デベロッパー',
+			statement:
+				'React・Next.js・JavaScript・PostgreSQL（Supabase）を中心に、使いやすく実用的な Web アプリケーションを開発しています。見やすい UI とデータベース層のセキュリティ設計を大切にしています。',
+			moreAboutBtn: '自己紹介を見る',
+			projectsBtn: '制作実績を見る',
+			photoPendingLabel: 'プロフィール写真',
+			photoPendingHint: '写真準備中',
+			floatLeft: 'React & Next.js',
+			floatRight: 'AUPP 3年・GPA 3.68',
+			floatBottom: 'JavaScript & Python'
+		},
+		capabilities: {
+			heading: 'できること・得意領域',
+			subheading: '大学および個人開発で取り組んできた 4 つの実践スキル'
+		},
+		archive: {
+			watermarkTop: 'Visual',
+			watermarkBottom: 'Archive',
+			eyebrow: '制作サイトのスクリーンショット',
+			heading: '実際に開発した Web サイト',
+			inspectHint: 'カードをクリックすると詳細やリンクをご覧いただけます'
+		},
+		toolkit: {
+			eyebrow: '習得・使用技術',
+			headingTop: 'My Technical',
+			headingBottom: 'Toolkit',
+			subheading: '各タイルをクリックすると、実際の制作や授業での活用内容を確認できます。',
+			usedInLabel: '主な使用場所：'
+		},
+		showcase: {
+			eyebrow: '主要プロジェクト',
+			heading: 'Beyond the Code',
+			filters: {
+				all: 'すべて (3)',
+				fullstack: 'フルスタック・DB',
+				frontend: 'フロントエンド・UI'
+			},
+			roleLabel: '担当',
+			impactLabel: '工夫したポイント',
+			caseStudyBtn: '詳細を見る',
+			codeBtn: 'GitHub',
+			liveBtn: '公開サイト',
+			modalClose: '閉じる',
+			highlightsTitle: '主な実装内容'
+		},
+		about: {
+			eyebrow: 'プロフィール',
+			heading: '自己紹介と開発スタイル',
+			lead: 'AUPP でソフトウェア開発を学びながら、日々の実装を通じて使いやすい Web サービス作りに取り組んでいます。',
+			cards: [
+				{
+					tag: '学歴 • AUPP',
+					title: 'American University of Phnom Penh',
+					meta: 'ソフトウェア開発専攻・3年生 • GPA 3.68（2028年卒業予定）',
+					body: 'データ構造（Java）、Web 開発（React / Next.js / JS）、データベース（PostgreSQL / Supabase）、および日本語を学んでいます。'
+				},
+				{
+					tag: '開発への意識',
+					title: '使いやすい UI と DB セキュリティ',
+					meta: 'React • Next.js • Supabase RLS • Git & GitHub',
+					body: 'スマホ対応の見やすい画面設計に加え、Supabase PostgreSQL の行レベルセキュリティ（RLS）でデータを安全に管理します。'
+				},
+				{
+					tag: '言語スキル',
+					title: '3言語でのコミュニケーション',
+					meta: 'クメール語（母語）・英語（流暢）・日本語（学習中）',
+					body: '英語・クメール語での開発協働に加え、日本のチームとも円滑に連携できるよう日本語の習得を続けています。'
+				}
+			]
+		},
+		cta: {
+			heading: 'Great Things Begin Together.',
+			subtitle:
+				'インターンシップや開発のご相談、採用に関するご連絡をお待ちしております。お気軽にお問い合わせください。',
+			emailLabel: 'メール',
+			telegramLabel: 'Telegram',
+			phoneLabel: '電話番号'
+		},
+		contactModal: {
+			title: 'スロン・ヴァヌットへのご連絡',
+			subtitle:
+				'Gmail またはメールアプリからメッセージを送信、または Telegram・お電話でご連絡いただけます。',
+			subjectLabel: '件名',
+			subjectPlaceholder: 'インターンシップ・採用について',
+			messageLabel: 'メッセージ',
+			messagePlaceholder: 'こんにちは。ポートフォリオを拝見し、ご連絡いたしました。',
+			sendGmailBtn: 'Gmail で送信',
+			openMailAppBtn: 'メールアプリを開く',
+			copyEmailBtn: 'メールをコピー',
+			copyPhoneBtn: '電話番号をコピー',
+			copiedLabel: 'コピーしました',
+			openTelegramBtn: 'Telegram で連絡',
+			callNowBtn: '電話をかける',
+			directInfoTitle: '直接のご連絡先',
+			closeBtn: '閉じる'
+		},
+		footer: {
+			tagline: 'React・Next.js・JavaScript・Python・Supabase による Web 開発。',
+			quickLinksTitle: 'クイックリンク',
+			connectTitle: '連絡先',
+			copyright: '© 2026 Srorn Vanuth — SvelteKit & Cloudflare Workers で構築'
+		}
+	},
+
+	km: {
+		nav: {
+			home: 'ទំព័រដើម',
+			about: 'អំពីខ្ញុំ',
+			projects: 'គម្រោង',
+			skills: 'ជំនាញ',
+			connect: 'ទំនាក់ទំនង'
+		},
+		hero: {
+			eyebrow: 'និស្សិតអភិវឌ្ឍន៍កម្មវិធី • AUPP',
+			nameWatermark: 'VANUTH',
+			displayName: 'ស្រន វ៉ាន់នុត (Srorn Vanuth)',
+			japaneseName: 'スロン・ヴァヌット',
+			role: 'Full-Stack Web Developer',
+			statement:
+				'ខ្ញុំបង្កើតកម្មវិធី Web ដោយប្រើ React, Next.js, JavaScript និង PostgreSQL (Supabase)—ដោយផ្តោតលើចំណុចប្រទាក់ស្អាត ងាយស្រួលប្រើ និងសុវត្ថិភាពទិន្នន័យកម្រិត Database។',
+			moreAboutBtn: 'ស្គាល់ខ្ញុំបន្ថែម',
+			projectsBtn: 'មើលស្នាដៃ',
+			photoPendingLabel: 'រូបភាពផ្ទាល់ខ្លួន',
+			photoPendingHint: 'នឹងបន្ថែមរូបភាពឆាប់ៗនេះ',
+			floatLeft: 'React & Next.js',
+			floatRight: 'AUPP · GPA 3.68',
+			floatBottom: 'JavaScript & Python'
+		},
+		capabilities: {
+			heading: 'អ្វីដែលខ្ញុំអាចជួយអ្នកបាន',
+			subheading: 'ជំនាញជាក់ស្តែងទាំង ៤ ផ្នែកដែលខ្ញុំបានអនុវត្តក្នុងគម្រោងសិក្សា និងគម្រោងផ្ទាល់ខ្លួន'
+		},
+		archive: {
+			watermarkTop: 'Visual',
+			watermarkBottom: 'Archive',
+			eyebrow: 'រូបភាពគេហទំព័រពិត',
+			heading: 'ទិដ្ឋភាពនៃគេហទំព័រដែលខ្ញុំបានបង្កើត',
+			inspectHint: 'ចុចលើរូបភាពណាមួយដើម្បីមើលព័ត៌មានលម្អិត និងតំណភ្ជាប់'
+		},
+		toolkit: {
+			eyebrow: 'បច្ចេកវិទ្យាដែលខ្ញុំបានរៀន និងប្រើ',
+			headingTop: 'My Technical',
+			headingBottom: 'Toolkit',
+			subheading: 'ចុចលើឧបករណ៍នីមួយៗដើម្បីមើលពីកន្លែងដែលខ្ញុំបានប្រើវា។',
+			usedInLabel: 'ប្រើក្នុង៖'
+		},
+		showcase: {
+			eyebrow: 'ស្នាដៃសំខាន់ៗ',
+			heading: 'Beyond the Code',
+			filters: {
+				all: 'ទាំងអស់ (3)',
+				fullstack: 'Full-Stack & DB',
+				frontend: 'Frontend & UI'
+			},
+			roleLabel: 'តួនាទី',
+			impactLabel: 'ចំណុចពិសេស',
+			caseStudyBtn: 'មើលលម្អិត',
+			codeBtn: 'GitHub',
+			liveBtn: 'គេហទំព័រផ្ទាល់',
+			modalClose: 'បិទ',
+			highlightsTitle: 'លក្ខណៈពិសេសសំខាន់ៗ'
+		},
+		about: {
+			eyebrow: 'ប្រវត្តិសិក្សា និងរបៀបធ្វើការ',
+			heading: 'អំពីខ្ញុំ និងស្តង់ដារការងារ',
+			lead: 'និស្សិតអភិវឌ្ឍន៍កម្មវិធីឆ្នាំទី ៣ នៅ AUPP ដែលផ្តោតលើការបង្កើតកម្មវិធី Web ស្អាត និងមានប្រយោជន៍។',
+			cards: [
+				{
+					tag: 'ការសិក្សា • AUPP',
+					title: 'American University of Phnom Penh',
+					meta: 'B.S. in Software Development • ឆ្នាំទី ៣ • GPA 3.68',
+					body: 'សិក្សា Data Structures (Java), Web Development (React/Next.js/JS), Database (PostgreSQL/Supabase) និងភាសាជប៉ុន។'
+				},
+				{
+					tag: 'របៀបបង្កើតកម្មវិធី',
+					title: 'UI ស្អាត និងសុវត្ថិភាព Database',
+					meta: 'React • Next.js • Supabase RLS • Git & GitHub',
+					body: 'ផ្តោតលើការរចនាដែលប្រើបានល្អលើទូរស័ព្ទ និងការពារទិន្នន័យនៅកម្រិត PostgreSQL RLS។'
+				},
+				{
+					tag: 'ភាសា',
+					title: 'ទំនាក់ទំនង ៣ ភាសា',
+					meta: 'ខ្មែរ (កំណើត) • អង់គ្លេស (ស្ទាត់) • ជប៉ុន (កំពុងសិក្សា)',
+					body: 'អាចសហការការងារជាភាសាខ្មែរ និងអង់គ្លេសបានល្អ និងកំពុងអភិវឌ្ឍភាសាជប៉ុនបន្ថែម។'
+				}
+			]
+		},
+		cta: {
+			heading: 'Great Things Begin Together.',
+			subtitle: 'បើកទូលាយសម្រាប់ឱកាសហាត់ការ គម្រោងសហការ និងការងារអភិវឌ្ឍន៍កម្មវិធី។ សូមទាក់ទងមកខ្ញុំគ្រប់ពេល។',
+			emailLabel: 'អ៊ីមែល',
+			telegramLabel: 'Telegram',
+			phoneLabel: 'ទូរស័ព្ទ'
+		},
+		contactModal: {
+			title: 'ទំនាក់ទំនង ស្រន វ៉ាន់នុត',
+			subtitle: 'ផ្ញើអ៊ីមែលតាម Gmail ឬកម្មវិធីអ៊ីមែល ឬទាក់ទងតាម Telegram និងទូរស័ព្ទ។',
+			subjectLabel: 'ប្រធានបទ',
+			subjectPlaceholder: 'សាកសួរអំពីការងារ ឬគម្រោង',
+			messageLabel: 'សារ',
+			messagePlaceholder: 'សួស្តី វ៉ាន់នុត ខ្ញុំចង់ទាក់ទងអំពី...',
+			sendGmailBtn: 'ផ្ញើតាម Gmail',
+			openMailAppBtn: 'បើកកម្មវិធីអ៊ីមែល',
+			copyEmailBtn: 'ចម្លងអ៊ីមែល',
+			copyPhoneBtn: 'ចម្លងលេខទូរស័ព្ទ',
+			copiedLabel: 'បានចម្លង!',
+			openTelegramBtn: 'ឆាតតាម Telegram',
+			callNowBtn: 'ហៅទូរស័ព្ទ',
+			directInfoTitle: 'ព័ត៌មានទំនាក់ទំនងផ្ទាល់',
+			closeBtn: 'បិទ'
+		},
+		footer: {
+			tagline: 'កម្មវិធី Web បង្កើតដោយ React, Next.js, JavaScript, Python & Supabase។',
+			quickLinksTitle: 'តំណភ្ជាប់រហ័ស',
+			connectTitle: 'ទំនាក់ទំនង',
+			copyright: '© 2026 Srorn Vanuth — បង្កើតដោយ SvelteKit & Cloudflare Workers'
+		}
 	}
 };

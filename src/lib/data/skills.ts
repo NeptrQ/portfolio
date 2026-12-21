@@ -2,107 +2,155 @@ import type { SkillItem } from '#lib/types/portfolio.ts';
 
 export const SKILLS: SkillItem[] = [
 	{
-		id: 'ts',
-		name: 'TypeScript',
-		shortCode: 'TS',
-		group: 'frontend',
-		accent: '#3178C6',
-		level: { ja: '実務・開発主力', km: 'ភាសាចម្បង', en: 'Primary Language' },
+		id: 'react',
+		name: 'React & Next.js',
+		shortCode: 'RX',
+		accent: '#0EA5E9',
+		textColor: '#FFFFFF',
+		usedIn: 'TradeVault · Farming Tools',
+		tiltClass: '-rotate-6 -translate-y-2',
+		category: {
+			en: 'Web Framework',
+			ja: 'Web フレームワーク',
+			km: 'Web Framework'
+		},
 		description: {
-			ja: '厳格な型安全性によりバグを未然に防ぎ、保守性の高いコードを書きます。',
-			km: 'សរសេរកូដមាន Type Safety តឹងរ៉ឹង កាត់បន្ថយកំហុស និងងាយស្រួលថែទាំ។',
-			en: 'Strict type safety for maintainable, bug-resistant web applications.'
+			en: 'Building full-stack web apps with reusable components, App Router pages, and responsive layouts.',
+			ja: 'コンポーネント設計と App Router を用いた実用的なフルスタック Web アプリを構築しています。',
+			km: 'បង្កើតកម្មវិធី Web Full-Stack ដោយប្រើ Components, App Router និងការរចនា Responsive។'
 		}
 	},
 	{
-		id: 'sveltekit',
-		name: 'SvelteKit / Svelte 5',
-		shortCode: 'SK',
-		group: 'frontend',
-		accent: '#FF3E00',
-		level: { ja: 'フロントエンド', km: 'Frontend', en: 'Frontend Framework' },
+		id: 'javascript',
+		name: 'JavaScript',
+		shortCode: 'JS',
+		accent: '#FACC15',
+		textColor: '#151412',
+		usedIn: 'SpiderWeb · Farming Tools',
+		tiltClass: 'rotate-4 translate-y-2',
+		category: {
+			en: 'Core Web Language',
+			ja: 'Web 開発言語',
+			km: 'ភាសាសរសេរកូដ Web'
+		},
 		description: {
-			ja: '軽量で高速な UI と Runes を用いたモダンな状態管理を実装します。',
-			km: 'បង្កើតគេហទំព័រលឿន និងស្រាលដោយប្រើ Svelte 5 Runes។',
-			en: 'Fast, lightweight interfaces built with Svelte 5 runes and SSR.'
+			en: 'DOM manipulation, interactive filtering, async API fetching, and client-side state logic.',
+			ja: 'DOM 操作、動的フィルタリング、非同期通信、ブラウザ上の状態管理を実装します。',
+			km: 'គ្រប់គ្រង DOM, ការចម្រោះទិន្នន័យ, Async API និងតក្កវិជ្ជាលើ Browser។'
 		}
 	},
 	{
-		id: 'nextjs',
-		name: 'Next.js / React',
-		shortCode: 'NX',
-		group: 'frontend',
-		accent: '#E2E8F0',
-		level: { ja: 'フルスタック', km: 'Full-Stack', en: 'Full-Stack Web' },
+		id: 'html-css',
+		name: 'HTML5 & CSS3',
+		shortCode: 'UI',
+		accent: '#EA580C',
+		textColor: '#FFFFFF',
+		usedIn: 'SpiderWeb · All Web Apps',
+		tiltClass: '-rotate-3 translate-y-3',
+		category: {
+			en: 'Frontend & Styling',
+			ja: 'フロントエンド・装飾',
+			km: 'Frontend & Styling'
+		},
 		description: {
-			ja: 'App Router とサーバーコンポーネントを用いた実用的な Web アプリを構築。',
-			km: 'បង្កើតកម្មវិធី Web ពេញលេញជាមួយ App Router និង React។',
-			en: 'Production web apps using App Router, SSR, and clean React state.'
+			en: 'Semantic HTML, CSS Grid/Flexbox, Tailwind CSS, and mobile-first responsive design.',
+			ja: 'セマンティック HTML、Grid/Flexbox、Tailwind CSS によるモバイル対応デザイン。',
+			km: 'HTML5, CSS Grid/Flexbox, Tailwind CSS និងការរចនាសម្រាប់ទូរស័ព្ទ។'
+		}
+	},
+	{
+		id: 'python',
+		name: 'Python',
+		shortCode: 'PY',
+		accent: '#3776AB',
+		textColor: '#FFFFFF',
+		usedIn: 'Scripting & Automation',
+		tiltClass: 'rotate-6 -translate-y-2',
+		category: {
+			en: 'Programming & Scripts',
+			ja: 'プログラミング・自動化',
+			km: 'Programming & Scripts'
+		},
+		description: {
+			en: 'Writing Python scripts for problem-solving, data handling, and workflow automation.',
+			ja: '課題解決やデータ処理、作業自動化のための Python スクリプトを作成します。',
+			km: 'សរសេរ Python Script សម្រាប់ដោះស្រាយបញ្ហា រៀបចំទិន្នន័យ និងស្វ័យប្រវត្តិកម្ម។'
 		}
 	},
 	{
 		id: 'supabase',
-		name: 'Supabase / PostgreSQL',
-		shortCode: 'PG',
-		group: 'backend',
+		name: 'PostgreSQL / Supabase',
+		shortCode: 'DB',
 		accent: '#3ECF8E',
-		level: { ja: 'DB設計・認証・RLS', km: 'មូលដ្ឋានទិន្នន័យ & RLS', en: 'Database & Security' },
+		textColor: '#0A251B',
+		usedIn: 'TradeVault · Farming Tools',
+		tiltClass: '-rotate-5 translate-y-1',
+		category: {
+			en: 'Database & Auth',
+			ja: 'DB 設計・認証',
+			km: 'Database & Auth'
+		},
 		description: {
-			ja: '行レベルセキュリティ（RLS）と RPC 関数でデータ保護を徹底します。',
-			km: 'ការពារទិន្នន័យកម្រិត Database ដោយប្រើ RLS Policies និង RPC។',
-			en: 'Row-Level Security policies, auth flows, and Postgres RPC gates.'
+			en: 'Relational tables, user authentication, file storage, and Row-Level Security (RLS) policies.',
+			ja: 'テーブル設計、ユーザー認証、ストレージ管理、RLS による安全なアクセス制御を行います。',
+			km: 'រចនាតារាងទិន្នន័យ User Auth, Storage និងសុវត្ថិភាព PostgreSQL RLS។'
 		}
 	},
 	{
-		id: 'k8s',
-		name: 'Docker / Kubernetes',
-		shortCode: 'K8s',
-		group: 'cloud',
-		accent: '#326CE5',
-		level: { ja: 'マイクロサービス', km: 'Cloud & Containers', en: 'Microservices' },
+		id: 'java',
+		name: 'Java',
+		shortCode: 'JV',
+		accent: '#DC2626',
+		textColor: '#FFFFFF',
+		usedIn: 'AUPP Data Structures & OOP',
+		tiltClass: 'rotate-3 -translate-y-3',
+		category: {
+			en: 'CS Fundamentals',
+			ja: '基礎アルゴリズム・OOP',
+			km: 'CS Fundamentals'
+		},
 		description: {
-			ja: 'コンテナ化、API Gateway、NGINX Ingress による分散システムを構築。',
-			km: 'រៀបចំ Microservices ដោយប្រើ Docker, Kubernetes និង NGINX Ingress។',
-			en: 'Containerized Node.js microservices, Pod orchestration, and Ingress routing.'
+			en: 'Object-oriented programming, data structures (LinkedList, HashTable, Stacks, Dijkstra).',
+			ja: 'オブジェクト指向設計およびデータ構造とアルゴリズム（木構造・ハッシュ・最短経路）を習得。',
+			km: 'ការសរសេរកម្មវិធី OOP និង Data Structures (LinkedList, HashTable, Dijkstra)។'
 		}
 	},
 	{
-		id: 'cloudflare',
-		name: 'Cloudflare Workers',
-		shortCode: 'CF',
-		group: 'cloud',
-		accent: '#F38020',
-		level: { ja: 'エッジデプロイ', km: 'Edge Deploy', en: 'Edge Deployment' },
+		id: 'nodejs',
+		name: 'Node.js & Express',
+		shortCode: 'ND',
+		accent: '#16A34A',
+		textColor: '#FFFFFF',
+		usedIn: 'University Backend Labs',
+		tiltClass: '-rotate-2 -translate-y-2',
+		category: {
+			en: 'Backend APIs',
+			ja: 'バックエンド API',
+			km: 'Backend APIs'
+		},
 		description: {
-			ja: 'エッジ環境への高速デプロイと低遅延な Web 配信を行います。',
-			km: 'ដាក់ដំណើរការគេហទំព័រលើ Cloudflare Workers ឱ្យលឿនទូទាំងពិភពលោក។',
-			en: 'Fast global edge deployment with SvelteKit Cloudflare adapter.'
+			en: 'Building REST APIs, routing, JWT authentication, and MongoDB database connections.',
+			ja: 'REST API 構築、ルーティング、JWT 認証、MongoDB 連携のバックエンド開発。',
+			km: 'បង្កើត REST API, Routing, ផ្ទៀងផ្ទាត់ JWT និងភ្ជាប់ទៅ MongoDB។'
 		}
 	},
 	{
-		id: 'quality',
-		name: 'ESLint / Prettier / Git PR',
-		shortCode: 'PR',
-		group: 'cloud',
-		accent: '#A855F7',
-		level: { ja: '品質管理・チーム開発', km: 'គុណភាពកូដ & Git', en: 'Workflow & Quality' },
+		id: 'git',
+		name: 'Git & GitHub',
+		shortCode: 'GT',
+		accent: '#151412',
+		textColor: '#FFFFFF',
+		usedIn: 'All Team & Solo Projects',
+		tiltClass: 'rotate-5 translate-y-2',
+		category: {
+			en: 'Version Control',
+			ja: 'バージョン管理',
+			km: 'Version Control'
+		},
 		description: {
-			ja: 'Issue・PR ベースの運用と自動 Lint/Format による安定した開発。',
-			km: 'គ្រប់គ្រងកូដតាម GitHub Issue/PR និងត្រួតពិនិត្យដោយ ESLint/Prettier។',
-			en: 'Issue/PR-driven development with strict ESLint and Prettier checks.'
-		}
-	},
-	{
-		id: 'languages',
-		name: 'JP / EN / KH',
-		shortCode: '3L',
-		group: 'language',
-		accent: '#F59E0B',
-		level: { ja: '多言語コミュニケーション', km: '៣ ភាសា', en: 'Trilingual Builder' },
-		description: {
-			ja: 'クメール語（母語）・英語（流暢）・日本語（学習中・JLPT準備中）。',
-			km: 'ភាសាខ្មែរ (កំណើត), អង់គ្លេស (ស្ទាត់ជំនាញ), ជប៉ុន (កំពុងសិក្សា)។',
-			en: 'Khmer (Native), English (Fluent), Japanese (Learning / JLPT track).'
+			en: 'Branching, Pull Requests, Issue tracking, and collaborating cleanly with teammates.',
+			ja: 'ブランチ運用、Issue・Pull Request によるチーム開発とコード管理を行っています。',
+			km: 'ប្រើប្រាស់ Branch, Pull Request, Issue និងការសហការកូដជាក្រុម។'
 		}
 	}
 ];
