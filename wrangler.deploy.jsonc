@@ -1,7 +1,7 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "portfolio",
-	"main": ".cloudflare/output/v1/workers/default/bundle/server/index.js",
+	"main": ".cloudflare/output/v1/workers/default/bundle/index.js",
 	"compatibility_date": "2026-12-08",
 	"compatibility_flags": ["nodejs_als"],
 	"assets": {
